@@ -1,0 +1,21 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="AnyCPU" />
+    <BuildType Name="Debug" />
+    <BuildType Name="discard" />
+    <BuildType Name="HSC" />
+    <BuildType Name="HSC_STI" />
+    <BuildType Name="KingDesign" />
+    <BuildType Name="NativeX86" />
+    <BuildType Name="NoLogo" />
+    <BuildType Name="Novatest" />
+    <BuildType Name="NPIC" />
+    <BuildType Name="ONYX" />
+    <BuildType Name="Release" />
+    <BuildType Name="ReleaseRD" />
+    <BuildType Name="ReleaseShinken" />
+    <BuildType Name="ReleaseSTI" />
+    <BuildType Name="SanEsu" />
+  </Configurations>
+  <Project Path="CI.ATFX.Reader.Demo.csproj" />
+</Solution>
